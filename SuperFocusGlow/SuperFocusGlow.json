@@ -1,0 +1,8 @@
+{
+  "Author": "Curious Cat",
+  "Name": "Super Focus Glow",
+  "Punchline": "Macht dein Fokusziel zum unübersehbaren Neon-Leuchtturm.",
+  "Description": "Zeichnet einen konfigurierbaren, stark leuchtenden Ring, Halo und Chevron über das bereits gesetzte Fokusziel. Befehl: /focusglow. Aus Gründen der Dalamud-Richtlinien in PvP hart deaktiviert.",
+  "ApplicableVersion": "any",
+  "Tags": ["accessibility", "focus-target", "ui"]
+}
