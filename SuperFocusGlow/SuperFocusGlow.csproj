@@ -2,8 +2,9 @@
 <Project Sdk="Dalamud.NET.Sdk/15.0.0">
   <PropertyGroup>
     <Version>0.1.0.0</Version>
-    <Authors>Curious Cat</Authors>
+    <Authors>kittenhaswares-ui</Authors>
     <Description>A high-visibility glow overlay for the current FFXIV focus target.</Description>
+    <PackageProjectUrl>https://github.com/kittenhaswares-ui/SuperFocusGlow</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <IsPackable>false</IsPackable>
     <Nullable>enable</Nullable>

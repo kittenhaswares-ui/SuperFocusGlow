@@ -80,6 +80,22 @@ SuperFocusGlow\bin\x64\Release\SuperFocusGlow.dll
 6. Ein Ziel auswählen und mit deiner normalen FFXIV-Taste oder `/focustarget <t>` als Fokusziel setzen.
 7. `/focusglow` öffnet die Einstellungen.
 
+## Als Custom Repository installieren
+
+Sobald dieses Projekt nach `kittenhaswares-ui/SuperFocusGlow` gepusht wurde, kannst du es wie deine anderen Testing-Plugins direkt über Dalamud installieren:
+
+1. `/xlsettings` öffnen.
+2. Unter **Experimental → Custom Plugin Repositories** folgende Adresse eintragen:
+
+   ```text
+   https://raw.githubusercontent.com/kittenhaswares-ui/SuperFocusGlow/main/repo.json
+   ```
+
+3. Testing-Plugins aktivieren und die Einstellungen übernehmen.
+4. `/xlplugins` öffnen und **Super Focus Glow** installieren.
+
+Die `repo.json` verweist auf `dist/latest.zip`. Beide Dateien sind bereits Bestandteil dieses Repositories. Nach einem neuen Build aktualisiert `Update-CustomRepo.ps1` das Testpaket, die Versionsfelder und den Zeitstempel.
+
 ## Befehle
 
 | Befehl | Wirkung |
@@ -99,12 +115,20 @@ Der Repo enthält bereits `.github/workflows/build.yml`. Nach einem Push auf `ma
 So schiebst du einen frisch erstellten GitHub-Repo hoch:
 
 ```powershell
-git remote add origin https://github.com/DEIN-NAME/SuperFocusGlow.git
-git branch -M main
+git remote add origin https://github.com/kittenhaswares-ui/SuperFocusGlow.git
 git push -u origin main
 ```
 
 Danach findest du den Build im GitHub-Tab **Actions** beim neuesten Lauf. Das Artefakt ist 14 Tage verfügbar und enthält die vom Dalamud-Packager erzeugten Release-Dateien einschließlich `latest.zip`. Entpacke für den Test bei Bedarf auch diese ZIP.
+
+Für ein Update des Custom Repositories lokal:
+
+```powershell
+.\Update-CustomRepo.ps1
+git add repo.json dist/latest.zip
+git commit -m "release: update Super Focus Glow"
+git push
+```
 
 ## Test-Checkliste
 
