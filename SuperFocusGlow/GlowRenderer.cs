@@ -23,7 +23,6 @@ internal sealed class GlowRenderer
         if (!configuration.Enabled ||
             !Plugin.PluginInterface.UiBuilder.ShouldModifyUi ||
             !Plugin.ClientState.IsLoggedIn ||
-            Plugin.ClientState.IsPvP ||
             (configuration.HideWithGameUi && Plugin.GameGui.GameUiHidden))
         {
             return;
