@@ -1,8 +1,8 @@
 {
   "Author": "kittenhaswares-ui",
   "Name": "Super Focus Glow",
-  "Punchline": "Macht dein Fokusziel zum unübersehbaren Neon-Leuchtturm.",
-  "Description": "Zeichnet einen konfigurierbaren, stark leuchtenden Ring, Halo und Chevron über das bereits gesetzte Fokusziel — jetzt auch in Crystalline Conflict, Frontline und anderen PvP-Gebieten. Befehl: /focusglow.",
+  "Punchline": "Turns your focus target into an impossible-to-miss neon beacon.",
+  "Description": "Draws a configurable high-visibility ring, halo, and chevrons over your existing focus target, including in Crystalline Conflict, Frontline, and other PvP areas. Command: /focusglow.",
   "RepoUrl": "https://github.com/kittenhaswares-ui/SuperFocusGlow",
   "ApplicableVersion": "any",
   "Tags": ["accessibility", "focus-target", "ui", "pvp"]
