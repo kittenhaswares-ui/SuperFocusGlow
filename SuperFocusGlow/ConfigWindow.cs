@@ -36,21 +36,19 @@ internal sealed class ConfigWindow : Window, IDisposable
         if (Plugin.ClientState.IsPvP)
         {
             ImGui.TextColored(
-                new Vector4(1.0f, 0.35f, 0.30f, 1.0f),
-                "PvP erkannt: Glow ist gemäß Dalamud-Richtlinien deaktiviert.");
+                new Vector4(0.30f, 0.85f, 1.0f, 1.0f),
+                "PvP erkannt — Super Focus Glow bleibt aktiv.");
         }
-        else
-        {
-            var focus = Plugin.TargetManager.FocusTarget;
-            var hasValidFocus = focus is not null && focus.IsValid();
-            ImGui.TextColored(
-                hasValidFocus
-                    ? new Vector4(0.30f, 1.0f, 0.55f, 1.0f)
-                    : new Vector4(1.0f, 0.78f, 0.25f, 1.0f),
-                hasValidFocus
-                    ? "Fokusziel erkannt — die Diskokugel ist bewaffnet."
-                    : "Gerade ist kein gültiges Fokusziel gesetzt.");
-        }
+
+        var focus = Plugin.TargetManager.FocusTarget;
+        var hasValidFocus = focus is not null && focus.IsValid();
+        ImGui.TextColored(
+            hasValidFocus
+                ? new Vector4(0.30f, 1.0f, 0.55f, 1.0f)
+                : new Vector4(1.0f, 0.78f, 0.25f, 1.0f),
+            hasValidFocus
+                ? "Fokusziel erkannt — die Diskokugel ist bewaffnet."
+                : "Gerade ist kein gültiges Fokusziel gesetzt.");
 
         DrawSectionHeader("Schnellwahl");
 

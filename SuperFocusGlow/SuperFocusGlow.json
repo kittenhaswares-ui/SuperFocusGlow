@@ -2,8 +2,8 @@
   "Author": "kittenhaswares-ui",
   "Name": "Super Focus Glow",
   "Punchline": "Macht dein Fokusziel zum unübersehbaren Neon-Leuchtturm.",
-  "Description": "Zeichnet einen konfigurierbaren, stark leuchtenden Ring, Halo und Chevron über das bereits gesetzte Fokusziel. Befehl: /focusglow. Aus Gründen der Dalamud-Richtlinien in PvP hart deaktiviert.",
+  "Description": "Zeichnet einen konfigurierbaren, stark leuchtenden Ring, Halo und Chevron über das bereits gesetzte Fokusziel — jetzt auch in Crystalline Conflict, Frontline und anderen PvP-Gebieten. Befehl: /focusglow.",
   "RepoUrl": "https://github.com/kittenhaswares-ui/SuperFocusGlow",
   "ApplicableVersion": "any",
-  "Tags": ["accessibility", "focus-target", "ui"]
+  "Tags": ["accessibility", "focus-target", "ui", "pvp"]
 }

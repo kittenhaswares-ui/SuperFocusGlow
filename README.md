@@ -16,18 +16,16 @@ Kurz gesagt: Aus dem Fokusziel wird ein pinker Leuchtturm mit amtlicher Diskokug
 - Blendet sich zusammen mit dem Spiel-UI aus
 - Verwendet ausschließlich öffentliche, lesende Dalamud-APIs
 - Keine Hooks, keine Signaturen, keine Zielautomatik, keine Eingabesimulation
-- **In PvP hart deaktiviert**
+- Funktioniert auch in Crystalline Conflict, Frontline, Rival Wings und Wolves' Den
 
-## Warum ist PvP deaktiviert?
+## Hinweis zu PvP
 
-Dalamuds aktuelle Plugin-Richtlinien nennen „Anything in PvP“ ausdrücklich als nicht zulässig. Darum prüft der Renderer `IClientState.IsPvP` und beendet sich dort sofort. Es gibt absichtlich keinen versteckten Schalter und kein zweites Build-Profil, das diese Sperre umgeht.
-
-Das Projekt ist damit als persönliche PvE-/Dev-Testbasis gedacht. Eine Aufnahme in das offizielle Dalamud-Repository ist nicht zugesichert und müsste wegen des Combat-Overlays gesondert geprüft werden. Beachte außerdem, dass Square Enix Drittanbieter-Tools grundsätzlich nicht erlaubt. Die Nutzung von Dalamud und selbst gebauten Plugins erfolgt auf eigenes Risiko.
+Dieser Custom-Repository-Build zeichnet das Overlay auch in PvP. Er liest weiterhin ausschließlich dein bereits manuell gesetztes Fokusziel und automatisiert weder Zielwahl noch Eingaben. Die offiziellen Dalamud-Veröffentlichungsrichtlinien schließen PvP-Plugins dennoch vom offiziellen Repository aus. Das Projekt bleibt deshalb ein persönlicher Testing-/Custom-Repository-Build. Beachte außerdem, dass Square Enix Drittanbieter-Tools grundsätzlich nicht erlaubt. Die Nutzung erfolgt auf eigenes Risiko.
 
 - Dalamud-Regeln: <https://dalamud.dev/plugin-publishing/restrictions/>
 - Square Enix zu Drittanbieter-Tools: <https://na.finalfantasyxiv.com/lodestone/topics/detail/36c4d699763603fadd2e61482b0c5d56cb2e4547>
 
-### Sichere PvP-Alternative im Spiel
+### Pluginfreie Alternative im Spiel
 
 Für PvP kannst du die eingebaute **Focus Target Bar** im FFXIV-HUD-Layout auf maximale Größe stellen und direkt unter beziehungsweise über dein Fadenkreuz schieben. Das verändert zwar nicht den kleinen Pfeil über dem Charakter, macht aber Name, HP und Status deines Fokusziels erheblich schwerer zu übersehen — ganz ohne Plugin-Risiko. FFXIV erlaubt Position und Größe seiner HUD-Elemente ausdrücklich im HUD-Layout zu ändern; die offizielle UI-Übersicht beschreibt außerdem die Focus Target Bar und das Setzen per `Shift+F`.
 
@@ -138,7 +136,7 @@ git push
 - Zonenwechsel, Tod und Respawn testen
 - UI mit `Scroll Lock` ausblenden: Overlay muss verschwinden
 - Dalamud „Reduced Motion“ aktivieren: Animation muss stoppen
-- PvP/Wolves' Den betreten: Renderer muss vollständig deaktiviert sein
+- PvP/Wolves' Den betreten: Overlay muss auf dem gesetzten Fokusziel sichtbar bleiben
 - `/focusglow static` und `/focusglow super` vergleichen
 
 ## Technischer Aufbau

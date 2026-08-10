@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 - 2026-08-10
+
+- Glow-Overlay in PvP freigeschaltet
+- Unterstützt Fokusziele in Crystalline Conflict, Frontline, Rival Wings und Wolves' Den
+- PvP-Status im Einstellungsfenster ergänzt
+- Weiterhin ausschließlich lesende Dalamud-APIs; keine Zielautomatik oder Eingabesimulation
+
 ## 0.1.0 - 2026-08-10
 
 - Erste testbare Repository-Fassung
