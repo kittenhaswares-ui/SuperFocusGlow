@@ -41,7 +41,7 @@ public sealed class Plugin : IDalamudPlugin
 
         CommandManager.AddHandler(CommandName, new CommandInfo(OnCommand)
         {
-            HelpMessage = "Öffnet die Einstellungen. Optionen: on, off, toggle, super, static, reset",
+            HelpMessage = "Opens the settings. Options: on, off, toggle, super, static, reset",
         });
 
         PluginInterface.UiBuilder.Draw += Draw;

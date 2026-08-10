@@ -2,13 +2,13 @@
   {
     "Author": "kittenhaswares-ui",
     "Name": "Super Focus Glow",
-    "Punchline": "Macht dein Fokusziel zum unübersehbaren Neon-Leuchtturm.",
-    "Description": "Zeichnet einen konfigurierbaren, stark leuchtenden Ring, Halo und Chevron über das bereits gesetzte Fokusziel — jetzt auch in Crystalline Conflict, Frontline und anderen PvP-Gebieten. Befehl: /focusglow.",
+    "Punchline": "Turns your focus target into an impossible-to-miss neon beacon.",
+    "Description": "Draws a configurable high-visibility ring, halo, and chevrons over your existing focus target, including in Crystalline Conflict, Frontline, and other PvP areas. Command: /focusglow.",
     "InternalName": "SuperFocusGlow",
-    "AssemblyVersion": "0.2.0.0",
-    "TestingAssemblyVersion": "0.2.0.0",
-    "Changelog": "PvP-Unterstützung: Das Glow-Overlay bleibt jetzt in Crystalline Conflict, Frontline, Rival Wings und Wolves' Den aktiv.",
-    "TestingChangelog": "PvP-Unterstützung: Das Glow-Overlay bleibt jetzt in Crystalline Conflict, Frontline, Rival Wings und Wolves' Den aktiv.",
+    "AssemblyVersion": "0.2.1.0",
+    "TestingAssemblyVersion": "0.2.1.0",
+    "Changelog": "English UI: Translates all settings, status text, command help, and plugin-listing metadata.",
+    "TestingChangelog": "English UI: Translates all settings, status text, command help, and plugin-listing metadata.",
     "RepoUrl": "https://github.com/kittenhaswares-ui/SuperFocusGlow",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -24,6 +24,6 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/kittenhaswares-ui/SuperFocusGlow/main/dist/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/kittenhaswares-ui/SuperFocusGlow/main/dist/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/kittenhaswares-ui/SuperFocusGlow/main/dist/latest.zip",
-    "LastUpdate": "1786336953"
+    "LastUpdate": "1786400000"
   }
 ]

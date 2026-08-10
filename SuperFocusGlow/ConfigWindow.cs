@@ -29,15 +29,15 @@ internal sealed class ConfigWindow : Window, IDisposable
         var changed = false;
 
         ImGui.TextWrapped(
-            "Der normale Fokus-Pfeil bleibt erhalten. Dieses Plugin legt eine extra auffällige " +
-            "Neon-Aura, einen Bodenring und große Chevrons darüber.");
+            "The normal focus-target marker stays visible. This plugin adds an extra-bright " +
+            "neon aura, ground ring, and large chevrons.");
         ImGui.Spacing();
 
         if (Plugin.ClientState.IsPvP)
         {
             ImGui.TextColored(
                 new Vector4(0.30f, 0.85f, 1.0f, 1.0f),
-                "PvP erkannt — Super Focus Glow bleibt aktiv.");
+                "PvP detected — Super Focus Glow remains active.");
         }
 
         var focus = Plugin.TargetManager.FocusTarget;
@@ -47,10 +47,10 @@ internal sealed class ConfigWindow : Window, IDisposable
                 ? new Vector4(0.30f, 1.0f, 0.55f, 1.0f)
                 : new Vector4(1.0f, 0.78f, 0.25f, 1.0f),
             hasValidFocus
-                ? "Fokusziel erkannt — die Diskokugel ist bewaffnet."
-                : "Gerade ist kein gültiges Fokusziel gesetzt.");
+                ? "Focus target detected — the disco ball is armed."
+                : "No valid focus target is currently set.");
 
-        DrawSectionHeader("Schnellwahl");
+        DrawSectionHeader("Quick presets");
 
         if (ImGui.Button("SUPER GLOWY"))
         {
@@ -59,97 +59,97 @@ internal sealed class ConfigWindow : Window, IDisposable
         }
 
         ImGui.SameLine();
-        if (ImGui.Button("Statisch / reizarm"))
+        if (ImGui.Button("Static / reduced motion"))
         {
             configuration.ApplyStaticAccessibilityPreset();
             configuration.Save();
         }
 
         ImGui.SameLine();
-        if (ImGui.Button("Zurücksetzen"))
+        if (ImGui.Button("Reset"))
         {
             configuration.ResetToDefaults();
             configuration.Save();
         }
 
-        DrawSectionHeader("Allgemein");
+        DrawSectionHeader("General");
 
         var enabled = configuration.Enabled;
-        if (ImGui.Checkbox("Glow aktiviert", ref enabled))
+        if (ImGui.Checkbox("Glow enabled", ref enabled))
         {
             configuration.Enabled = enabled;
             changed = true;
         }
 
         var hideWithUi = configuration.HideWithGameUi;
-        if (ImGui.Checkbox("Mit dem Spiel-UI ausblenden", ref hideWithUi))
+        if (ImGui.Checkbox("Hide with game UI", ref hideWithUi))
         {
             configuration.HideWithGameUi = hideWithUi;
             changed = true;
         }
 
         var foreground = configuration.DrawInForeground;
-        if (ImGui.Checkbox("Im Vordergrund zeichnen", ref foreground))
+        if (ImGui.Checkbox("Draw in foreground", ref foreground))
         {
             configuration.DrawInForeground = foreground;
             changed = true;
         }
 
         var reducedMotion = configuration.ReducedMotion;
-        if (ImGui.Checkbox("Animationen reduzieren", ref reducedMotion))
+        if (ImGui.Checkbox("Reduce animations", ref reducedMotion))
         {
             configuration.ReducedMotion = reducedMotion;
             changed = true;
         }
 
         var rainbow = configuration.RainbowMode;
-        if (ImGui.Checkbox("Regenbogenmodus", ref rainbow))
+        if (ImGui.Checkbox("Rainbow mode", ref rainbow))
         {
             configuration.RainbowMode = rainbow;
             changed = true;
         }
 
-        DrawSectionHeader("Elemente");
+        DrawSectionHeader("Elements");
 
         var groundRing = configuration.ShowGroundRing;
-        if (ImGui.Checkbox("Leuchtender Bodenring", ref groundRing))
+        if (ImGui.Checkbox("Glowing ground ring", ref groundRing))
         {
             configuration.ShowGroundRing = groundRing;
             changed = true;
         }
 
         var halo = configuration.ShowTargetHalo;
-        if (ImGui.Checkbox("Halo um das Ziel", ref halo))
+        if (ImGui.Checkbox("Halo around target", ref halo))
         {
             configuration.ShowTargetHalo = halo;
             changed = true;
         }
 
         var rays = configuration.ShowRays;
-        if (ImGui.Checkbox("Rotierende Strahlen", ref rays))
+        if (ImGui.Checkbox("Rotating rays", ref rays))
         {
             configuration.ShowRays = rays;
             changed = true;
         }
 
         var chevron = configuration.ShowChevron;
-        if (ImGui.Checkbox("Große Chevrons", ref chevron))
+        if (ImGui.Checkbox("Large chevrons", ref chevron))
         {
             configuration.ShowChevron = chevron;
             changed = true;
         }
 
         var label = configuration.ShowFocusLabel;
-        if (ImGui.Checkbox("FOCUS-Schriftzug", ref label))
+        if (ImGui.Checkbox("FOCUS label", ref label))
         {
             configuration.ShowFocusLabel = label;
             changed = true;
         }
 
-        DrawSectionHeader("Look");
+        DrawSectionHeader("Appearance");
 
         var glowColor = configuration.GlowColor;
-        if (ImGui.ColorEdit4("Glow-Farbe", ref glowColor))
+        if (ImGui.ColorEdit4("Glow color", ref glowColor))
         {
             configuration.GlowColor = glowColor;
             changed = true;
@@ -157,7 +157,7 @@ internal sealed class ConfigWindow : Window, IDisposable
 
         ImGui.SetNextItemWidth(300.0f);
         var intensity = configuration.Intensity;
-        if (ImGui.SliderFloat("Intensität", ref intensity, 0.25f, 2.50f, "%.2f"))
+        if (ImGui.SliderFloat("Intensity", ref intensity, 0.25f, 2.50f, "%.2f"))
         {
             configuration.Intensity = intensity;
             changed = true;
@@ -165,7 +165,7 @@ internal sealed class ConfigWindow : Window, IDisposable
 
         ImGui.SetNextItemWidth(300.0f);
         var sizeScale = configuration.SizeScale;
-        if (ImGui.SliderFloat("Gesamtgröße", ref sizeScale, 0.60f, 2.00f, "%.2f"))
+        if (ImGui.SliderFloat("Overall size", ref sizeScale, 0.60f, 2.00f, "%.2f"))
         {
             configuration.SizeScale = sizeScale;
             changed = true;
@@ -173,7 +173,7 @@ internal sealed class ConfigWindow : Window, IDisposable
 
         ImGui.SetNextItemWidth(300.0f);
         var auraRadius = configuration.AuraRadius;
-        if (ImGui.SliderFloat("Halo-Radius", ref auraRadius, 24.0f, 120.0f, "%.0f px"))
+        if (ImGui.SliderFloat("Halo radius", ref auraRadius, 24.0f, 120.0f, "%.0f px"))
         {
             configuration.AuraRadius = auraRadius;
             changed = true;
@@ -181,7 +181,7 @@ internal sealed class ConfigWindow : Window, IDisposable
 
         ImGui.SetNextItemWidth(300.0f);
         var pulseSpeed = configuration.PulseSpeed;
-        if (ImGui.SliderFloat("Pulsgeschwindigkeit", ref pulseSpeed, 0.10f, 2.00f, "%.2f Hz"))
+        if (ImGui.SliderFloat("Pulse speed", ref pulseSpeed, 0.10f, 2.00f, "%.2f Hz"))
         {
             configuration.PulseSpeed = pulseSpeed;
             changed = true;
@@ -189,7 +189,7 @@ internal sealed class ConfigWindow : Window, IDisposable
 
         ImGui.SetNextItemWidth(300.0f);
         var pulseAmount = configuration.PulseAmount;
-        if (ImGui.SliderFloat("Pulsstärke", ref pulseAmount, 0.0f, 0.45f, "%.2f"))
+        if (ImGui.SliderFloat("Pulse strength", ref pulseAmount, 0.0f, 0.45f, "%.2f"))
         {
             configuration.PulseAmount = pulseAmount;
             changed = true;
@@ -197,7 +197,7 @@ internal sealed class ConfigWindow : Window, IDisposable
 
         ImGui.SetNextItemWidth(300.0f);
         var groundPadding = configuration.GroundPadding;
-        if (ImGui.SliderFloat("Abstand zum Hitbox-Rand", ref groundPadding, 0.0f, 4.0f, "%.2f yalm"))
+        if (ImGui.SliderFloat("Hitbox edge padding", ref groundPadding, 0.0f, 4.0f, "%.2f yalm"))
         {
             configuration.GroundPadding = groundPadding;
             changed = true;
@@ -205,14 +205,14 @@ internal sealed class ConfigWindow : Window, IDisposable
 
         ImGui.SetNextItemWidth(300.0f);
         var verticalOffset = configuration.VerticalOffset;
-        if (ImGui.SliderFloat("Vertikale Korrektur", ref verticalOffset, -1.0f, 5.0f, "%.2f yalm"))
+        if (ImGui.SliderFloat("Vertical offset", ref verticalOffset, -1.0f, 5.0f, "%.2f yalm"))
         {
             configuration.VerticalOffset = verticalOffset;
             changed = true;
         }
 
         ImGui.Spacing();
-        ImGui.TextDisabled("Slash-Befehl: /focusglow");
+        ImGui.TextDisabled("Slash command: /focusglow");
 
         if (changed)
         {

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 - 2026-08-11
+
+- Translated the settings UI, status text, slash-command help, and plugin-listing metadata into English
+
 ## 0.2.0 - 2026-08-10
 
 - Glow-Overlay in PvP freigeschaltet
