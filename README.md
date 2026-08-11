@@ -1,5 +1,12 @@
 # Super Focus Glow
 
+> [!IMPORTANT]
+> **Retired.** The complete focus-target renderer is now part of
+> [Seiton Sense](https://github.com/kittenhaswares-ui/SeitonSense), together
+> with an optional current-target highlight and a separate target-information
+> HUD. This repository and its final package remain available only as a rollback
+> path; use Seiton Sense for future updates.
+
 Ein kleines Dalamud-Plugin für FFXIV, das dein **bereits gesetztes Fokusziel** mit einem sehr auffälligen Neon-Overlay markiert. Der normale Fokus-Pfeil des Spiels bleibt dabei unverändert sichtbar; Super Focus Glow legt zusätzlich einen pulsierenden Halo, einen leuchtenden Bodenring, große Chevrons und auf Wunsch den Schriftzug `FOCUS` darüber.
 
 Kurz gesagt: Aus dem Fokusziel wird ein pinker Leuchtturm mit amtlicher Diskokugel-Zulassung.
