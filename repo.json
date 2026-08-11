@@ -2,13 +2,13 @@
   {
     "Author": "kittenhaswares-ui",
     "Name": "Super Focus Glow",
-    "Punchline": "Turns your focus target into an impossible-to-miss neon beacon.",
-    "Description": "Draws a configurable high-visibility ring, halo, and chevrons over your existing focus target, including in Crystalline Conflict, Frontline, and other PvP areas. Command: /focusglow.",
+    "Punchline": "Retired: merged into Seiton Sense.",
+    "Description": "This standalone plugin is retired. Its focus-target glow now lives in Seiton Sense alongside a current-target highlight and a separate information HUD.",
     "InternalName": "SuperFocusGlow",
     "AssemblyVersion": "0.2.1.0",
     "TestingAssemblyVersion": "0.2.1.0",
-    "Changelog": "English UI: Translates all settings, status text, command help, and plugin-listing metadata.",
-    "TestingChangelog": "English UI: Translates all settings, status text, command help, and plugin-listing metadata.",
+    "Changelog": "Retired after the complete renderer was integrated into Seiton Sense 0.4. Existing release files remain available only as a rollback path.",
+    "TestingChangelog": "Retired after the complete renderer was integrated into Seiton Sense 0.4. Existing release files remain available only as a rollback path.",
     "RepoUrl": "https://github.com/kittenhaswares-ui/SuperFocusGlow",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -19,11 +19,11 @@
       "ui",
       "pvp"
     ],
-    "IsHide": false,
+    "IsHide": true,
     "IsTestingExclusive": true,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/kittenhaswares-ui/SuperFocusGlow/main/dist/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/kittenhaswares-ui/SuperFocusGlow/main/dist/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/kittenhaswares-ui/SuperFocusGlow/main/dist/latest.zip",
-    "LastUpdate": "1786400000"
+    "LastUpdate": "1786484700"
   }
 ]
